@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aplicație Web - Resurse Personale</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Proiect Informatică Aplicată - Prezentare Resurse</h1>
+    </header>
+    <section id="date-personale">
+        <h2>Nume și Prenume | Date de Contact</h2>
+        <p>Nume: Lazar Bianca</p>
+        <p>Email: lazar.io.bianca@student.utcluj.ro </p>
+    </section>
+
+    <section id="componente-caracteristici">
+        <h2>Componente și Caracteristici Sistem</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Denumire componentă</th>
+                    <th>Producător</th>
+                    <th>Parametri</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Model Laptop</td>
+                    <td>Lenovo</td>
+                    <td>16'' IdeaPad Slim 3 16AHP10, WUXGA IPS</td>
+                </tr>
+                <tr>
+                    <td>Procesor</td>
+                    <td>AMD</td>
+                    <td>Ryzen™ 7 8840HS, 16M Cache, up to 5.10 GHz</td>
+                </tr>
+                <tr>
+                    <td>Memorie RAM</td>
+                    <td>-</td>
+                    <td>24 GB DDR5</td>
+                </tr>
+                <tr>
+                    <td>Placă Video Integrată</td>
+                    <td>AMD</td>
+                    <td>Radeon 780M</td>
+                </tr>
+                <tr>
+                    <td>Stocare Principală</td>
+                    <td>-</td>
+                    <td>1 TB SSD</td>
+                </tr>
+                <tr>
+                    <td>Sistem de Operare</td>
+                    <td>-</td>
+                    <td>No OS (Fără sistem de operare)</td>
+                </tr>
+                </tbody>
+        </table>
+    </section>
+
+    <section id="structura-retelei">
+        <h2>Structura Rețelei Personale</h2>
+               <img src="diagrama_retea.png" alt="Diagrama Rețelei Personale">
+        <p>Schema rețelei include elemente precum: PC-ul principal (Lenovo IdeaPad Slim 3), Router, Dispozitive Mobile.</p>
+    </section>
+
+    <section id="caracteristici-conexiune">
+        <h2>Caracteristici Conexiune Rețea</h2>
+        <ul>
+            <li>*Adresa MAC:* F0-20-FF-98-11-9C</li>
+            <li>*Adresa IP:* 192.168.0.132</li>
+            <li>*Debit la download:* 480 Mbps</li>
+            <li>*Debit la upload:* 440 Mbps</li>
+        </ul>
+    </section>
+
+    <section id="monitorizare-resurse">
+        <h2>Monitorizare Resurse</h2>
+        <div id="slideshow-container" ondblclick="startSlideshow()"> 
+            <img src="printscreen_cpu_1.png" alt="Monitorizare Resurse 1" class="monitor-img">
+            <img src="printscreen_mem_2.png" alt="Monitorizare Resurse 2" class="monitor-img">
+            <img src="printscreen_proc_3.png" alt="Monitorizare Resurse 3" class="monitor-img">
+        </div>
+        <p><strong>Instrucțiune JS:</strong> Dați *dublu click* pe zona de monitorizare de deasupra pentru a începe slide-show-ul (tranziție 3 secunde).</p>
+    </section>
+
+    <footer>
+        <p>Proiect realizat în tehnologii web (HTML5, CSS3, JS)</p>
+    </footer>
+    <script src="script.js"></script>
+
+</body>
+</html>
